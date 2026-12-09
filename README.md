@@ -461,9 +461,9 @@ Potential future improvements include:
 
 ## Team
 
-Mr. Ayush Tomar
-Mr. Mohammed Mudassir Siddiqui
-Mr. Alihasan Vidhani
+- Mr. Ayush Tomar
+- Mr. Mohammed Mudassir Siddiqui
+- Mr. Alihasan Vidhani
 **Academic Year: 2026–27**
 
 ---
@@ -471,5 +471,4 @@ Mr. Alihasan Vidhani
 ## Status
 
 **Current status:** Model development, evaluation pipeline, and FastAPI backend implemented.
-
-Frontend development is handled separately.
+Frontend implemented.
